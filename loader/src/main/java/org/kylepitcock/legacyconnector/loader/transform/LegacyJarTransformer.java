@@ -707,6 +707,7 @@ public final class LegacyJarTransformer {
             buildHeightChecks += BuildHeightRewriter.apply(node, hierarchy, version);
             org.kylepitcock.legacyconnector.loader.transform.compat.BuildCraftChestPairing.apply(node, version);
             if (org.kylepitcock.legacyconnector.loader.transform.compat.Ic2MinerDepth.apply(node, version) > 0) result.notes.add("The mining machine digs down to the bottom of the world, not only to y=0");
+            org.kylepitcock.legacyconnector.loader.transform.compat.CompatFixes1122.apply(node, version, result.notes);
             org.kylepitcock.legacyconnector.loader.transform.compat.AtumKilnRecipeIds.apply(node, version);
             org.kylepitcock.legacyconnector.loader.transform.compat.MagicBeesRailcraftRemaps1122.apply(node);
             org.kylepitcock.legacyconnector.loader.transform.compat.RailcraftOriginalCertificate.apply(node, version);
